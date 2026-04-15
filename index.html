@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Harsh Sahu — Graphic Designer specializing in brand identity, social media design, and visual storytelling. View my creative portfolio.">
+    <title>Harsh Sahu | Graphic Designer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cursor Glow Effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="nav-logo">
+            <span class="logo-text">H</span>
+            <span class="logo-dot">.</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#work" class="nav-link">Work</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-links">
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#work" class="mobile-link">Work</a></li>
+            <li><a href="#services" class="mobile-link">Services</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-grid-bg"></div>
+        <div class="hero-content">
+            <div class="hero-tag">
+                <span class="tag-dot"></span>
+                <span>Available for Freelance</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-line">Harsh</span>
+                <span class="hero-line hero-line-italic">Sahu</span>
+            </h1>
+            <p class="hero-subtitle">Graphic Designer & Visual Storyteller</p>
+            <p class="hero-desc">I craft compelling visual identities, social media designs, and marketing materials that help brands connect with their audience.</p>
+            <div class="hero-actions">
+                <a href="#work" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Get in Touch</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="30">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Clients</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Years Exp.</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-label">
+                <span class="label-line"></span>
+                <span>About Me</span>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="about-heading">Designing experiences that <em>inspire</em> and <em>engage</em></h2>
+                    <p class="about-desc">I'm Harsh Sahu, a passionate graphic designer based in India. I specialize in creating visually stunning designs for brands, businesses, and entrepreneurs. From social media creatives to complete brand identities — I bring ideas to life with bold typography, thoughtful layouts, and eye-catching visuals.</p>
+                    <p class="about-desc">My expertise spans across product advertising, promotional graphics, social media marketing designs, and brand collateral. I work primarily with Canva, Photoshop, and Illustrator to deliver designs that not only look beautiful but also drive real results for my clients.</p>
+                    <div class="about-tools">
+                        <span class="tool-tag">Canva</span>
+                        <span class="tool-tag">Photoshop</span>
+                        <span class="tool-tag">Illustrator</span>
+                        <span class="tool-tag">Figma</span>
+                        <span class="tool-tag">Social Media Design</span>
+                        <span class="tool-tag">Brand Identity</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section class="work" id="work">
+        <div class="container">
+            <div class="section-label">
+                <span class="label-line"></span>
+                <span>Selected Work</span>
+            </div>
+            <h2 class="work-heading">Featured Projects</h2>
+            <p class="work-subheading">A curated selection of my recent design work across various industries</p>
+
+            <!-- Filter Tabs -->
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="social">Social Media</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="advertising">Advertising</button>
+            </div>
+
+            <!-- Project Grid -->
+            <div class="project-grid">
+                
+                <!-- Project 1 - Food Restaurant Flyer (user sample) -->
+                <div class="project-card" data-category="advertising">
+                    <div class="project-image">
+                        <img src="images/project_coffee_brand.png" alt="Brew & Co. Coffee Brand Social Media Design" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <span class="project-category-tag">Brand Design</span>
+                                <h3>Brew & Co.</h3>
+                                <p>Premium coffee brand social media presence design</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Brew & Co. — Coffee Brand</h3>
+                        <span class="project-type">Social Media Design</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 - Fitness Poster -->
+                <div class="project-card" data-category="advertising">
+                    <div class="project-image">
+                        <img src="images/project_fitness_poster.png" alt="Fitness Gym Promotional Poster Design" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <span class="project-category-tag">Advertising</span>
+                                <h3>FitZone Gym</h3>
+                                <p>Bold and energetic promotional poster for gym launch</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">FitZone — Gym Promotion</h3>
+                        <span class="project-type">Poster Design</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 - Real Estate -->
+                <div class="project-card" data-category="social">
+                    <div class="project-image">
+                        <img src="images/project_real_estate.png" alt="Real Estate Social Media Advertisement" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <span class="project-category-tag">Social Media</span>
+                                <h3>LuxHome Realty</h3>
+                                <p>Premium real estate social media campaign creatives</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">LuxHome — Real Estate</h3>
+                        <span class="project-type">Social Media Campaign</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 - Skincare Brand -->
+                <div class="project-card" data-category="branding">
+                    <div class="project-image">
+                        <img src="images/project_skincare_brand.png" alt="Skincare Brand Design" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <span class="project-category-tag">Branding</span>
+                                <h3>GlowNaturals</h3>
+                                <p>Elegant skincare brand identity and packaging design</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">GlowNaturals — Skincare</h3>
+                        <span class="project-type">Brand Identity</span>
+                    </div>
+                </div>
+
+                <!-- Project 5 - Fashion Sale -->
+                <div class="project-card" data-category="social">
+                    <div class="project-image">
+                        <img src="images/project_fashion_sale.png" alt="Fashion Sale Banner Design" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <span class="project-category-tag">E-Commerce</span>
+                                <h3>Vogue Street</h3>
+                                <p>End of season sale campaign across digital platforms</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Vogue Street — Fashion</h3>
+                        <span class="project-type">Sale Banner Design</span>
+                    </div>
+                </div>
+
+                <!-- Project 6 - Travel Agency -->
+                <div class="project-card" data-category="branding">
+                    <div class="project-image">
+                        <img src="images/project_travel_agency.png" alt="Travel Agency Social Media Design" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <span class="project-category-tag">Travel</span>
+                                <h3>WanderLux</h3>
+                                <p>Travel agency visual identity and promotional creatives</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">WanderLux — Travel</h3>
+                        <span class="project-type">Visual Identity</span>
+                    </div>
+                </div>
+
+                <!-- Project 7 - The Grill Father -->
+                <div class="project-card" data-category="social">
+                    <div class="project-image">
+                        <img src="images/project_grill_father.png" alt="The Grill Father Social Media Design" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <span class="project-category-tag">Social Media</span>
+                                <h3>The Grill Father</h3>
+                                <p>Bold and mouth-watering social media campaign for a premium grill & burger restaurant</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">The Grill Father — Restaurant</h3>
+                        <span class="project-type">Social Media Campaign</span>
+                    </div>
+                </div>
+
+                <!-- Project 8 - TechCity Gadget Repair -->
+                <div class="project-card" data-category="social">
+                    <div class="project-image">
+                        <img src="images/project_techcity.jpg" alt="TechCity Gadget Repair Social Media Design" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <span class="project-category-tag">Social Media</span>
+                                <h3>TechCity</h3>
+                                <p>Modern and tech-focused social media creatives for a smartphone & laptop repair service</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">TechCity — Gadget Repair</h3>
+                        <span class="project-type">Social Media Design</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-label">
+                <span class="label-line"></span>
+                <span>What I Do</span>
+            </div>
+            <h2 class="services-heading">Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-number">01</div>
+                    <h3 class="service-title">Social Media Design</h3>
+                    <p class="service-desc">Eye-catching posts, stories, and reels covers designed for Instagram, Facebook, LinkedIn, and more.</p>
+                    <div class="service-line"></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">02</div>
+                    <h3 class="service-title">Brand Identity</h3>
+                    <p class="service-desc">Complete visual branding including logos, color palettes, typography, and brand guidelines.</p>
+                    <div class="service-line"></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">03</div>
+                    <h3 class="service-title">Marketing Collateral</h3>
+                    <p class="service-desc">Flyers, brochures, banners, and promotional materials that drive engagement and conversions.</p>
+                    <div class="service-line"></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">04</div>
+                    <h3 class="service-title">Product Advertising</h3>
+                    <p class="service-desc">Compelling product mockups, advertisements, and e-commerce visuals that sell.</p>
+                    <div class="service-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-label">
+                <span class="label-line"></span>
+                <span>Get in Touch</span>
+            </div>
+            <div class="contact-content">
+                <h2 class="contact-heading">Let's create something <em>amazing</em> together</h2>
+                <p class="contact-desc">Have a project in mind? I'd love to hear about it. Drop me a message and let's bring your vision to life.</p>
+                <div class="contact-grid">
+                    <a href="mailto:harsh.sahu.200328@gmail.com" class="contact-card" id="contact-email">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">harsh.sahu.200328@gmail.com</span>
+                        </div>
+                        <div class="contact-arrow">→</div>
+                    </a>
+                    <a href="tel:+917440620046" class="contact-card" id="contact-phone">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">Phone</span>
+                            <span class="contact-value">+91 7440620046</span>
+                        </div>
+                        <div class="contact-arrow">→</div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <span class="footer-logo">Harsh Sahu</span>
+                <p class="footer-tagline">Graphic Designer & Visual Storyteller</p>
+            </div>
+            <div class="footer-right">
+                <p class="footer-copy">&copy; 2026 Harsh Sahu. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
